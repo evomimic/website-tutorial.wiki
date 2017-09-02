@@ -5,6 +5,6 @@ This site contains code, docs and other files created while walking through Mozi
 
 
 Here are some fonts I liked:
-"<link href="https://fonts.googleapis.com/css?family=Encode+Sans+Semi+Condensed:200,400,700|Open+Sans:400,400i,700,700i" rel="stylesheet">"
+<link href="https://fonts.googleapis.com/css?family=Encode+Sans+Semi+Condensed:200,400,700|Open+Sans:400,400i,700,700i" rel="stylesheet">
 
 Here is a monochromatic teal color scheme: #004d4d, #006666, #008080,  #009a9a, #00b3b3, #00cdcd
